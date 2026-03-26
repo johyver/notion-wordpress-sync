@@ -1,0 +1,14 @@
+{
+  "name": "notion-wordpress-sync",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.2.15",
+    "axios": "^1.9.0",
+    "dotenv": "^17.3.1",
+    "express": "^4.21.2"
+  }
+}
